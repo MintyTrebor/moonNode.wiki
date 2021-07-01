@@ -11,7 +11,7 @@ The node will pass through the original incoming msg object to the "Event Out" o
  - `msg.moonNode.lastEventValue` = the value of the last matching event.
 
 ### Configuration
-**Model Path** : Enter the JSON path of the *Model* object to watch for. This is typically in the format `object.object.object`, for example `print_stats.filename` refers to the current file in use.
+**Model Path** : Enter the JSON path of the *Model* object to watch for. This is typically in the format `object.object.object`, for example `print_stats.filename` refers to the current file in use. If the path contains a space it should be formatted like this `["temperature_sensor chamber"].temperature` (example).
 
 **Interval (sec's)** : The minimum amount of time between triggering matching events in seconds.
 
