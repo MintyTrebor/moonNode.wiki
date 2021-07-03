@@ -10,6 +10,6 @@ Moonraker IP: Select the IP address of Moonraker
 The node can optionally accept `msg.payload.cmd` within the incoming msg object. If this value is set in the incoming msg object, it will override the *Command* value set in the configuration interface.
 
 ## Output
-CMD Out - Passes through the original incoming msg object to the output when the command has triggered or actioned.
-CMD Response Data - If the command returns data (eg probe values) they will be outputted here (not available in stateless mode)
+CMD Out - Passes through the original incoming msg object to the output when the command has triggered or actioned.  
+CMD Response Data - If the command returns data (eg probe values) they will be outputted here (not available in stateless mode)  
 Error - If the command responds with an error the error data will be outputted here (not available in stateless mode)
