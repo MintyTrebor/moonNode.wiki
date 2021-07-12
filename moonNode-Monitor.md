@@ -9,6 +9,9 @@ Other than name, moonNode-Monitor has two parameters:
 * **Moonraker IP**. Change this to the IP address of the Moonraker service. 
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
+## Model Object Selection  
+Select any combination of the Machine objects you wish to monitor.
+
 ## Input
 **Monitor In**  
 The monitor node checks for `payload.monitorState` value of `ON` or `OFF` to start/stop the node connecting to Moonraker. Useful in scenarios where monitoring is not required 24/7. (EG. control by Start/Stop buttons on a dashboard) 
