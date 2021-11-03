@@ -8,7 +8,7 @@ sudo systemctl enable nodered.service
 sudo systemctl start nodered
 ```
 
-The next set of actions will add a setting to node-red to enable storage persistence - which is a way of retaining values through a reboot by allowing them to be stored in a file. (This is used by some of the NodeDSF examples; eg. to store file paths for the Time-lapse).
+The next set of actions will add a setting to node-red to enable storage persistence - which is a way of retaining values through a reboot by allowing them to be stored in a file.
 ```
 sudo nano settings.js
 ```
