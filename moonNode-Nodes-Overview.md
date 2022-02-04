@@ -1,9 +1,9 @@
 # Nodes  
 moonNode has three main nodes and one connector node:
 
- - **[moonNode-Monitor](https://github.com/MintyTrebor/moonNode/wiki/)**   -  Connects to and processes the data from Moonraker.
- - **[moonNode-Event](https://github.com/MintyTrebor/moonNode/wiki/)**  -  Watches for changes to user defined objects in the data from Moonraker and triggers events.
- - **[moonNode-Command](https://github.com/MintyTrebor/moonNode/wiki/)**  -  Sends a g-code command to Moonraker.
+ - **[moonNode-Monitor](https://github.com/MintyTrebor/moonNode/wiki/moonNode-Monitor)**   -  Connects to and processes the data from Moonraker.
+ - **[moonNode-Event](https://github.com/MintyTrebor/moonNode/wiki/moonNode-Event)**  -  Watches for changes to user defined objects in the data from Moonraker and triggers events.
+ - **[moonNode-Command](https://github.com/MintyTrebor/moonNode/wiki/moonNode-Command)**  -  Sends a g-code command to Moonraker.
 
 ### moonNode-Connector
 This configuration node is used to store the IP address (IP:PORT) of the Moonraker server and set the mode of operation. The two parameters are:
