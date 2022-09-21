@@ -5,8 +5,9 @@ The moonNode-Monitor node is the primary node for establishing the connection be
 Typically only one moonNode-Monitor node is required for each node-red instance. It is recommended to connect the output of moonNode-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Model*.  
   
 ## Setup
-Other than name, moonNode-Monitor has two parameters:  
-* **Moonraker IP**. Change this to the IP address of the Moonraker service. 
+Other than name, moonNode-Monitor has three parameters:  
+* **Moonraker IP**. Change this to the IP address & port of the Moonraker service.  eg: `192.168.1.1:7125`
+* **Moonraker API**. Change this to the API key provided by Moonraker if you have enabled authorization.  
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
 ## Model Object Selection  
