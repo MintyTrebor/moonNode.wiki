@@ -11,4 +11,4 @@ If you do not already have Node-Red installed consider the following before depl
 You should validate your available resources on the SBC before implementing, as you do not want to compromise the performance of Moonraker & Klipper by implementing Node-Red. Also take into consideration that each active "flow" you create will consume ram & cpu resources whilst it is processing.  
 
 ### Considerations for Node-Red when not installed on the Moonraker SBC
-In this setup, moonNode will connect to Moonraker over your network, which will introduce a tiny amount of latency into the communication between moonNode & moonNode.
+In this setup, moonNode will connect to Moonraker over your network, which will introduce a tiny amount of latency into the communication between moonNode & moonraker.
