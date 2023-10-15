@@ -28,7 +28,7 @@ The combination of objects provides, the complete current state of the *machine*
 ### msg.payload.fullModel
 This object always holds a copy of the full *Model* which is always up-to date with the latest information. 
 
-### msg.payload.pacthModel
+### msg.payload.patchModel
 Contains the latest changes to the *Model* sent by Moonraker. It is a fragment of the full *Model* containing only the data that has changed. The patchModel has already been merged into the fullModel object.
 
 ### msg.payload.prevModel
